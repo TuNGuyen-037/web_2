@@ -1,0 +1,46 @@
+POST  http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "john_3",
+  "password": "john"
+}
+
+### Login
+POST  http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "john_3",
+  "password": "john"
+}
+
+### Get User Profile
+POST  http://localhost:5000/api/posts
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODRiYjdlOTc0ZDc5YTE1MzUyYjY2N2MiLCJpYXQiOjE3NDk3OTI3NTN9.Ha-2sAJyE-sz1TfGc8vS2802F8vFqyR9IJ4CdH8Ids0
+
+{
+  "title": "React",
+  "description": "React",
+  "url": "react.com"
+}
+
+### Get All Posts
+GET http://localhost:5000/api/posts
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODRiYjdlOTc0ZDc5YTE1MzUyYjY2N2MiLCJpYXQiOjE3NDk3OTI3NTN9.Ha-2sAJyE-sz1TfGc8vS2802F8vFqyR9IJ4CdH8Ids0
+
+### Update Post
+PUT http://localhost:5000/api/posts/684bb80f74d79a15352b667f
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODRiYjdlOTc0ZDc5YTE1MzUyYjY2N2MiLCJpYXQiOjE3NDk3OTI3NTN9.Ha-2sAJyE-sz1TfGc8vS2802F8vFqyR9IJ4CdH8Ids0
+
+{
+  "title": "Updated React",
+  "description": "Updated React",
+  "url": "chat.openai.com/"
+}
+
+###  Delete Post
+DELETE http://localhost:5000/api/posts/684bb80f74d79a15352b667f
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODRiYjdlOTc0ZDc5YTE1MzUyYjY2N2MiLCJpYXQiOjE3NDk3OTI3NTN9.Ha-2sAJyE-sz1TfGc8vS2802F8vFqyR9IJ4CdH8Ids0
